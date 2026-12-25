@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>EXT TV</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; worker-src 'self' blob:; media-src 'self' blob:; connect-src 'self' blob:; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'">
+<link rel="stylesheet" href="app.css"></head>
+<body class="home booting">
+<div id="stage"><video id="v" playsinline></video><div id="shade"></div></div>
+
+<header id="top"><div class="brand"><img src="logo.png" alt=""><b>EXT TV</b></div>
+  <label id="find"><svg><use href="#i-search"/></svg><input id="q" type="text" autocomplete="off" spellcheck="false" placeholder="اسم قناة، حروف منها، نوع، أو بلد"><button id="qx" title="امسح" hidden><svg><use href="#i-x"/></svg></button></label>
+  <div class="win"><button data-w="close" title="إغلاق"><svg><use href="#i-x"/></svg></button><button data-w="max" title="تكبير"><svg><use href="#i-max"/></svg></button><button data-w="min" title="تصغير"><svg><use href="#i-min"/></svg></button></div></header>
+<nav id="rail"></nav>
+<main id="main" tabindex="-1"></main>
+
+<section id="hud" aria-label="التحكم">
+  <div class="hud-top"><button id="back" title="رجوع"><svg><use href="#i-back"/></svg></button><span id="hlogo"></span><div><b id="hname"></b><i id="hsub"></i></div></div>
+  <div class="hud-bar" dir="ltr">
+    <div id="seek" role="slider" aria-label="الوقت" aria-valuemin="0" aria-valuemax="100"><i class="t"></i><i class="b"></i><i class="p"></i><u class="k"></u><em id="tip"></em></div>
+    <div class="btns"><button id="play" class="big" title="إيقاف وتشغيل"><svg><use href="#i-pause"/></svg></button>
+      <button id="r10" title="رجوع 10 ثواني"><svg><use href="#i-r10"/></svg></button><button id="f10" title="تقديم 10 ثواني"><svg><use href="#i-f10"/></svg></button>
+      <button id="mute" title="كتم الصوت"><svg><use href="#i-vol"/></svg></button><div id="vol" role="slider" aria-label="الصوت" aria-valuemin="0" aria-valuemax="100"><i></i><u></u></div><span id="volt"></span>
+      <button id="live" title="ارجع للبث المباشر"><i></i><span>مباشر</span></button><span id="behind"></span>
+      <span class="gap"></span>
+      <button id="prev" title="القناة السابقة"><svg><use href="#i-up"/></svg></button><button id="next" title="القناة التالية"><svg><use href="#i-down"/></svg></button>
+      <button id="fix" title="القناة تقطّع؟ حدّثها ودوّر أحسن رابط"><svg><use href="#i-fix"/></svg><span>حدّث القناة</span></button><button id="star" title="ضيفها للمفضلة"><svg><use href="#i-heart"/></svg><span>المفضلة</span></button><button id="sleep" title="مؤقت النوم"><svg><use href="#i-moon"/></svg><span></span></button><button id="qual" title="الجودة وشكل الصورة"><svg><use href="#i-gear"/></svg><span></span></button>
+      <button id="list" title="القنوات"><svg><use href="#i-list"/></svg><span>القنوات</span></button><button id="mini" title="شاشة صغيرة فوق البرامج"><svg><use href="#i-pip"/></svg></button><button id="full" title="ملء الشاشة"><svg><use href="#i-full"/></svg></button></div></div>
+</section>
+<aside id="drawer"><div class="dh"><select id="dcat" title="القسم"></select></div><div id="dlist"></div></aside>
+<div id="dock" hidden><button id="dplay" title="إيقاف وتشغيل"><svg><use href="#i-pause"/></svg></button><button id="dopen"><b></b><i>افتح الشاشة</i></button><button id="dstop" title="أطفئ القناة"><svg><use href="#i-x"/></svg></button></div>
+<div id="wait" hidden><svg class="spin"><use href="#i-sun"/></svg><b></b><i></i><div></div><section></section></div>
+<div id="menu" hidden></div><div id="toast" role="status"></div>
+<div id="splash"><div class="rays"></div><svg class="sun"><use href="#i-sun"/></svg><img src="logo.png" alt=""><h1>EXT TV</h1><p>قنوات العراق والعالم بمكان واحد</p><footer dir="ltr">Developed by <b>EXT Ali</b></footer></div>
+<div id="svg" hidden></div>
+<script src="hls.min.js"></script><script src="search.js"></script><script src="app.js"></script></body></html>

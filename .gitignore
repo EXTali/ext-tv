@@ -1,0 +1,7 @@
+out/
+catalog/api/
+catalog/build.log
+__pycache__/
+*.blob
+HANDOFF.md
+release.ps1
